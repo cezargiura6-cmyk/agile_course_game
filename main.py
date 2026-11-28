@@ -1,4 +1,4 @@
-from utils.read_game_data import read_game_data
+#from utils.read_game_data import read_game_data
 
 def main():
    #TODO start scene
