@@ -1,10 +1,13 @@
-#from utils.read_game_data import read_game_data
+from random import randrange
+from scenes.adventure_scene import adventure_scene 
+
+NR_SCENES = randrange(5, 20)
 
 def main():
    #TODO start scene
-   #TODO actual game
+   for i in range(NR_SCENES):
+      adventure_scene(i, NR_SCENES)
    #TODO end scene
-   print("WIP")
 
 if __name__ == "__main__":
    main()
