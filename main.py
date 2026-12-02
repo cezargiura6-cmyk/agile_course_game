@@ -1,7 +1,7 @@
-#from utils.read_game_data import read_game_data
+from scenes.first_scene import first_scene
 
 def main():
-   #TODO start scene
+   first_scene()
    #TODO actual game
    #TODO end scene
    print("WIP")
