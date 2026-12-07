@@ -1,9 +1,8 @@
-#from utils.read_game_data import read_game_data
+from scenes.last_scene import end_scene
 
 def main():
-   #TODO start scene
+   end_scene()
    #TODO actual game
-   #TODO end scene
    print("WIP")
 
 if __name__ == "__main__":
