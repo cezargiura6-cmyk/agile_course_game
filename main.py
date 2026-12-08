@@ -1,13 +1,10 @@
-from random import randrange
-from scenes.adventure_scene import adventure_scene 
-
-NR_SCENES = randrange(5, 20)
+from scenes.first_scene import first_scene
+from scenes.last_scene import end_scene
 
 def main():
-   #TODO start scene
-   for i in range(NR_SCENES):
-      adventure_scene(i, NR_SCENES)
-   #TODO end scene
+   first_scene()
+   #TODO actual game
+   end_scene()
 
 if __name__ == "__main__":
    main()
