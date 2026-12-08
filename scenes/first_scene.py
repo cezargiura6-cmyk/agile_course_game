@@ -1,3 +1,5 @@
-def first_scene():
+def first_scene(NR_SCENES):
    with open("scene_data/first_scene.txt", "r") as f:
-       print(f.read())
+       line = f.read()
+       line = line.replace("{X}", str(NR_SCENES))
+       print(line)
