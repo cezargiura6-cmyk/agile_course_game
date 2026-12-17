@@ -1,5 +1,5 @@
 import random 
-from read_game_data import read_game_data
+from utils.read_game_data import read_game_data
 
 def generate_random_monster():
     # TODO: Read from data monster_classes.txt using the function read_game_data.py
